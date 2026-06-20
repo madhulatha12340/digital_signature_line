@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Student Update </title>
+
+ <style>
+        /* Modern Purple Theme */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #A06CD5; 
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .search-container {
+            background-color: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+            text-align: center;
+            width: 450px;
+        }
+
+        h1 {
+            color: #4B0082; /* Deep purple matching your header */
+            margin-bottom: 10px;
+            font-size: 28px;
+        }
+
+        h2 {
+            color: #6a11cb;
+            font-weight: normal;
+
+            margin-bottom: 30px;
+            border-bottom: 2px solid #fbc2eb;
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+
+        .form-group {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+        }
+
+        label {
+            font-weight: bold;
+            color: #333;
+        }
+
+        input[type="text"] {
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            width: 180px;
+            outline: none;
+        }
+
+        input[type="text"]:focus {
+            border-color: #6a11cb;
+        }
+
+        input[type="submit"] {
+            padding: 10px 20px;
+            background-color: #4B0082;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #6a11cb;
+        }
+    </style>
+
+</head>
+<body>
+<center>
+		<!-- <h1>
+			<font color="violet" size="35px">Student Management System</font>
+		</h1> -->
+		 
+		<div class="search-container">
+        <h1> Digital Signature Line</h1>
+        <h2>Update Job Info</h2>
+		
+		
+		<form action="./job-update-controller.jsp">
+		  <div class="form-group">
+			<label>Enter Job Code:</label>
+			<input type="text" name="code"  placeholder="e.g. 453"  required />
+			<input type="submit" value="search" />
+			 </div>
+		</form>
+		</div>
+</center>
+</body>
+</html>
